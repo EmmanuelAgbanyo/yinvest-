@@ -1,5 +1,5 @@
 
-import React, from 'react';
+import React from 'react';
 import Card from './Card';
 import SparklesIcon from '../icons/SparklesIcon';
 
