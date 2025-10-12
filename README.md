@@ -10,7 +10,7 @@ Yinvest is a comprehensive financial tracker designed to empower students. It he
 *   **AI Financial Insights:** Get personalized advice on your spending habits and learn about Ghana's finance market to make informed decisions.
 
 ## Demo Account
-
+*   **username:** demo
 *   **PIN:** 1166
 
 ## Run and deploy your AI Studio app
