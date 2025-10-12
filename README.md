@@ -13,11 +13,6 @@ Yinvest is a comprehensive financial tracker designed to empower students. It he
 *   **username:** demo
 *   **PIN:** 1166
 
-## Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/drive/1QBstenPKAJ4lcESO3ZOTC3jcTWJl4Sdd
 
 ## Run Locally
 
