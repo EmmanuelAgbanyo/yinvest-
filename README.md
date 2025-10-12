@@ -1,7 +1,7 @@
 
-# Y-Ivest
+# Y-Invest
 
-Yvest is a comprehensive financial tracker designed to empower students. It helps you monitor your Yinvest student fund, manage your personal expenses and income, and gain valuable financial literacy.
+Yinvest is a comprehensive financial tracker designed to empower students. It helps you monitor your Yinvest student fund, manage your personal expenses and income, and gain valuable financial literacy.
 
 ## Features
 
